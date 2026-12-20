@@ -1,0 +1,16 @@
+### Akademik Personel | Bilgisayar Mühendisliği Bölümü
+Kaynak: https://bilgisayar.aku.edu.tr/akademik-personel/
+
+### Akademik Personel
+
+- Bilgisayar Bilimleri (Computer Science) Anabilim Dalı (Division): Doç. Dr. Gür Emre GÜRAKSIN Anabilim Dalı Başkanı (Head of Division) Ofis No: 1103 Dahili Telefon: 0272 218 2304 E-mail: emreguraksin@aku.edu.tr | Bilgisayar Bilimleri (Computer Science) Anabilim Dalı (Division): Araştırma Alanları: Yapay Zeka, Görüntü İşleme Akademik CV
+- Bilgisayar Bilimleri (Computer Science) Anabilim Dalı (Division): Dr. Öğretim Üyesi Özkan ASLAN Ofis No: 1310 Dahili Telefon: 0272 218 2362 E-mail: oaslan@aku.edu.tr | Bilgisayar Bilimleri (Computer Science) Anabilim Dalı (Division): Araştırma Alanları: Doğal Dil İşleme Akademik CV
+
+- Bilgisayar Yazılımı (Computer Software) Anabilim Dalı (Division): Doç. Dr. Ahmet Haşim YURTTAKAL Anabilim Dalı Başkanı (Head of Division) Ofis No: 217 (Lab. Binası) Dahili Telefon: 0272 218 2405 E-mail: ahyurttakal@aku.edu.tr | Bilgisayar Yazılımı (Computer Software) Anabilim Dalı (Division): Araştırma Alanları: Veri Bilimi, Bilgi Keşfi Akademik CV
+- Bilgisayar Yazılımı (Computer Software) Anabilim Dalı (Division): Dr. Öğretim Üyesi İnayet Hakkı ÇİZMECİ Ofis No: 1226 Dahili Telefon: 0272 218 2364 E-mail: icizmeci@aku.edu.tr | Bilgisayar Yazılımı (Computer Software) Anabilim Dalı (Division): Araştırma Alanları: Algoritmalar ve Hesaplama Kuramı, Optimizasyon, Yapay Zeka, Robotik Akademik CV
+- Bilgisayar Yazılımı (Computer Software) Anabilim Dalı (Division): Arş. Gör. Ali Kemal AY Öğretim Elemanı Ofis No: 201(Bilgisayar Ağları Lab.) Dahili Telefon: 0272 218 2389 E-mail: akay@aku.edu.tr | Bilgisayar Yazılımı (Computer Software) Anabilim Dalı (Division): Araştırma Alanları: Makine Öğrenmesi Akademik CV
+
+- Bilgisayar Donanımı (Computer Hardware) Anabilim Dalı (Division): Dr. Öğretim Üyesi Naim KARASEKRETER Anabilim Dalı Başkanı (Head of Division) Ofis No: 1113 Dahili Telefon: 0272 218 2348 E-mail: karasekreter@aku.edu.tr | Bilgisayar Donanımı (Computer Hardware) Anabilim Dalı (Division): Araştırma Alanları: Kablosuz Algılayıcı Ağlar, Gömülü Sistem Akademik CV
+- Bilgisayar Donanımı (Computer Hardware) Anabilim Dalı (Division): Arş. Gör. Hilal KARTAL ÇOKAL Öğretim Elemanı Ofis No: 123 Dahili Telefon: – E-mail: hkartal@aku.edu.tr | Bilgisayar Donanımı (Computer Hardware) Anabilim Dalı (Division): Araştırma Alanları: Doğal Dil İşleme Akademik CV
+
+- Yapay Zeka Anabilim Dalı (Division): Dr. Öğretim Üyesi Kerem GENCER Anabilim Dalı Başkanı (Head of Division) Ofis No: 1226 Dahili Telefon: 0272 218 2372 E-mail: kgencer@aku.edu.tr | Yapay Zeka Anabilim Dalı (Division): Araştırma Alanları: Biyoenformatik Akademik CV

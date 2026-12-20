@@ -1,0 +1,23 @@
+# Python ve sanal ortam
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Gizli anahtarlar ve sistem dosyaları
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+
+# Yedekler
+backup_before_*/
+*.bak
+*.prev
+
+# 100 MB üstü model ağırlıkları (GitHub limiti nedeniyle hariç)
+models/wav2vec2_viseme_model.pt
+models/emotion_distilbert/model.safetensors
