@@ -1,10 +1,12 @@
 fastapi
 uvicorn[standard]
+python-multipart
 pydantic
 httpx
+pypdf
+beautifulsoup4
 torch
 transformers
-sentence-transformers
 faster-whisper
 edge-tts
 librosa
