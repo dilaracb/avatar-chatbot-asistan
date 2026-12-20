@@ -1,4 +1,4 @@
-# Etkileşimli 3D Avatar Chatbot (AKÜ Asistan Varyantı)
+# Etkileşimli 3D Avatar Chatbot
 
 Orijinal 3D avatar chatbot projesinin; özel asistan VRM modeli (`asistan_test.vrm`), ofis arka planı, kurum logosu ve optimize edilmiş duruş/mimik ayarlarıyla yapılandırılmış bağımsız sürümüdür.
 
